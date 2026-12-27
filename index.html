@@ -74,6 +74,43 @@ a{color:#D86BFF}a:hover{color:#EBA8FF}
 @media (prefers-reduced-motion: reduce){.gimg,.gimg img,.lb,.lb img{transition:none}}
 </style>
 <style>html,body{margin:0;background:#0A0A0A}</style>
+<style>
+form.is-sent > :not(.sent-ov){display:none!important}
+.sent-ov{grid-column:1/-1;position:relative;border-radius:14px;background:rgba(216,107,255,.05);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:28px 20px;opacity:0;transform:scale(.99);transition:opacity .3s ease,transform .3s ease;border:1px solid rgba(216,107,255,.25)}
+.sent-ov.show{opacity:1;transform:none}
+.sent-ov h3{margin:2px 0 0;font-size:20px;font-family:'Rubik Glitch',sans-serif;font-weight:400;letter-spacing:1px;color:#fff;letter-spacing:.02em;opacity:0;transform:translateY(10px);transition:all .35s ease .45s}
+.sent-ov p{margin:0;max-width:340px;color:#A9B1BC;font-size:14px;line-height:1.6;opacity:0;transform:translateY(10px);transition:all .35s ease .55s}
+.sent-ov.show h3,.sent-ov.show p,.sent-ov.show .sent-again{opacity:1;transform:none}
+.sent-again{margin-top:4px;padding:7px 16px!important;font-size:13px!important;background:none;border:1px solid rgba(216,107,255,.6);color:#fff;border-radius:999px;padding:10px 20px;font:inherit;font-size:14px;cursor:pointer;opacity:0;transform:translateY(10px);transition:all .35s ease .65s,background .2s}
+.sent-again:hover{background:#D86BFF;color:#0A0A0A}
+.sent-burst{position:relative;width:44px;height:44px}
+.sent-burst svg{width:44px;height:44px;filter:drop-shadow(0 0 6px rgba(216,107,255,.35))}
+.sent-ring{fill:none;stroke:#D86BFF;stroke-width:4;stroke-dasharray:327;stroke-dashoffset:327;transform-origin:center;transform:rotate(-90deg)}
+.sent-check{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70}
+.sent-ov.show .sent-ring{animation:sentRing .45s cubic-bezier(.65,0,.35,1) .1s forwards}
+.sent-ov.show .sent-check{animation:sentCheck .3s cubic-bezier(.65,0,.35,1) .45s forwards}
+.sent-burst i{position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px;background:#D86BFF;clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);opacity:0}
+.sent-burst i:nth-child(3n){background:#fff;width:7px;height:7px;margin:-3.5px}
+.sent-burst i:nth-child(4n){background:#7FE7FF}
+.sent-ov.show .sent-burst i{animation:sentBit .9s cubic-bezier(.2,.7,.3,1) calc(.7s + var(--t)) forwards}
+.sent-gl{position:relative;display:inline-block;text-shadow:0 0 10px rgba(216,107,255,.3)}
+.sent-gl::before,.sent-gl::after{content:attr(data-text);position:absolute;inset:0;pointer-events:none;opacity:0}
+.sent-gl::before{color:#38E1FF;clip-path:inset(10% 0 60% 0)}
+.sent-gl::after{color:#D86BFF;clip-path:inset(55% 0 10% 0)}
+.sent-ov.show .sent-gl{animation:sentGlIn .45s steps(1) .5s both}
+.sent-ov.show .sent-gl::before{animation:sentSliceA .45s steps(1) .5s both}
+.sent-ov.show .sent-gl::after{animation:sentSliceB .45s steps(1) .5s both}
+@keyframes sentGlIn{0%{opacity:0;transform:translate(0)}10%{opacity:1;transform:translate(-3px,1px) skewX(-6deg)}25%{transform:translate(5px,-1px)}40%{opacity:.4;transform:translate(-3px,0) skewX(8deg)}55%{opacity:1;transform:translate(2px,1px)}75%{transform:translate(-1px,0)}100%{opacity:1;transform:none}}
+@keyframes sentSliceA{0%{opacity:1;transform:translate(-4px,0);clip-path:inset(8% 0 62% 0)}20%{transform:translate(6px,0);clip-path:inset(40% 0 35% 0)}40%{transform:translate(-4px,0);clip-path:inset(70% 0 5% 0)}60%{transform:translate(3px,0);clip-path:inset(20% 0 55% 0)}80%,100%{opacity:0;transform:none}}
+@keyframes sentSliceB{0%{opacity:1;transform:translate(4px,0);clip-path:inset(60% 0 8% 0)}20%{transform:translate(-6px,0);clip-path:inset(15% 0 60% 0)}40%{transform:translate(4px,0);clip-path:inset(45% 0 30% 0)}60%{transform:translate(-3px,0);clip-path:inset(75% 0 2% 0)}80%,100%{opacity:0;transform:none}}
+@keyframes sentSliceAP{0%,91%,97%,100%{opacity:0;transform:none}92%{opacity:1;transform:translate(-5px,0);clip-path:inset(12% 0 58% 0)}94%{opacity:1;transform:translate(4px,0);clip-path:inset(48% 0 28% 0)}}
+@keyframes sentSliceBP{0%,91%,97%,100%{opacity:0;transform:none}92%{opacity:1;transform:translate(5px,0);clip-path:inset(62% 0 10% 0)}95%{opacity:1;transform:translate(-4px,0);clip-path:inset(25% 0 52% 0)}}
+@keyframes sentRing{to{stroke-dashoffset:0}}
+@keyframes sentCheck{to{stroke-dashoffset:0}}
+@keyframes sentPop{0%{transform:scale(1)}50%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes sentBit{0%{opacity:1;transform:translate(0,0) rotate(0) scale(.6)}70%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1)}}
+@media (prefers-reduced-motion: reduce){.sent-ov,.sent-ov *{animation:none!important;transition:none!important}.sent-ring,.sent-check{stroke-dashoffset:0}.sent-ov h3,.sent-ov p,.sent-again{opacity:1;transform:none}.sent-burst i{display:none}}
+</style>
 </head>
 <body>
 <div id="root" class=" grid-bg" style="--accent: #D86BFF; font-family: 'Space Grotesk', system-ui, sans-serif; color: #F2F5F8; min-width: 0">
@@ -253,7 +290,7 @@ a{color:#D86BFF}a:hover{color:#EBA8FF}
         <label class="lbl" style="grid-column: 1 / -1">Message *<textarea class="f" name="message" rows="5" placeholder="Tell me about your product..."></textarea></label>
         <button type="button" class="shine" style="grid-column: 1 / -1; background: #D86BFF; color: #0A0A0A; border: 0; font: 700 15px 'Space Grotesk', sans-serif; padding: 13px; border-radius: 8px; cursor: pointer; min-height: 48px">Send message ➤</button>
       </form>
-      <p style="margin: 0; text-align: center; font-size: 13px; color: #8A929E">I usually reply within 48 hours.</p>
+      <p style="margin: 0; text-align: center; font-size: 13px; color: #8A929E">I usually reply within 24 hours.</p>
       <div style="display: flex; justify-content: center; gap: 10px">
         <a class="ib" href="https://www.tiktok.com/@subi.tech1" aria-label="TikTok"><img src="img/tiktok.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
         <a class="ib" href="https://www.instagram.com/subi.tech1" aria-label="Instagram"><img src="img/instagram.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
@@ -335,6 +372,23 @@ a{color:#D86BFF}a:hover{color:#EBA8FF}
         '\nProduct category: ' + pick('category') + '\nPackage: ' + pick('package') + '\n\n' + v('message');
       window.location.href = 'mailto:subitech.collabs@gmail.com?subject=' + encodeURIComponent('Collab inquiry' + (v('company') ? ' from ' + v('company') : '')) + '&body=' + encodeURIComponent(body);
     };
+    form.style.position = 'relative';
+    var showSent = function () {
+      var ov = document.createElement('div'); ov.className = 'sent-ov'; ov.setAttribute('role', 'status');
+      var bits = '';
+      for (var i = 0; i < 0; i++) {
+        var a = (i / 16) * Math.PI * 2 + Math.random() * 0.3, d = 90 + Math.random() * 70;
+        bits += '<i style="--x:' + (Math.cos(a) * d).toFixed(0) + 'px;--y:' + (Math.sin(a) * d).toFixed(0) + 'px;--r:' + (Math.random() * 360).toFixed(0) + 'deg;--t:' + (0.05 + Math.random() * 0.25).toFixed(2) + 's"></i>';
+      }
+      ov.innerHTML = '<div class="sent-burst">' + bits + '<svg viewBox="0 0 120 120" aria-hidden="true"><circle class="sent-ring" cx="60" cy="60" r="52"/><path class="sent-check" d="M38 62 l15 15 l30 -32"/></svg></div>' +
+        '<h3 class="sent-gl" data-text="MESSAGE SENT!">MESSAGE SENT!</h3><p>Thanks for reaching out. Talk soon!</p>' +
+        '<button type="button" class="sent-again">Send another message</button>';
+      form.classList.add('is-sent'); form.appendChild(ov);
+      requestAnimationFrame(function () { ov.classList.add('show'); });
+      ov.querySelector('.sent-again').addEventListener('click', function () {
+        ov.classList.remove('show'); setTimeout(function () { ov.remove(); form.classList.remove('is-sent'); }, 300);
+      });
+    };
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var fd = new FormData(form);
@@ -346,9 +400,8 @@ a{color:#D86BFF}a:hover{color:#EBA8FF}
         if (r.ok) {
           form.querySelectorAll('input:not([name=_gotcha]),textarea').forEach(function (el) { el.value = ''; });
           form.querySelectorAll('select').forEach(function (el) { el.selectedIndex = 0; });
-          note.style.color = '#E9B8FF'; note.textContent = "Thanks! Your message was sent. I'll get back to you within 1–2 business days.";
-          btn.textContent = 'Sent ✓';
-          setTimeout(function () { btn.disabled = false; btn.textContent = label; }, 4000);
+          btn.disabled = false; btn.textContent = label; note.textContent = '';
+          showSent();
         } else {
           return r.json().catch(function () { return {}; }).then(function (d) {
             var msg = d && d.errors && d.errors.length ? d.errors.map(function (x) { return x.message; }).join(' ') : '';
