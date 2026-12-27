@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subi Tech | Media Kit</title>
+<meta name="description" content="Subi Tech media kit: desk setup and tech product content by Cesar (@subi.tech1). Rates, audience and collab info.">
+<meta property="og:title" content="Subi Tech | Media Kit">
+<meta property="og:description" content="Desk setups and honest tech reviews. Rates, audience and collab info.">
+<meta property="og:image" content="img/gallery-setup.jpg">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&family=Space+Mono:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0A}
+a{color:#D86BFF}a:hover{color:#EBA8FF}
+.grid-bg{background:#0A0A0A url(img/hex-tile.svg) 0 0/519.62px 360px repeat}
+.surface{background:#121212 url(img/hex-tile.svg) 0 0/519.62px 360px repeat}
+.card{background:#121212;border:1px solid #2A2A2A;border-radius:14px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 34px rgba(216,107,255,.18)}
+.sh{margin:0;font-size:clamp(30px,3.6vw,44px);font-weight:700;text-transform:uppercase;letter-spacing:.5px;text-shadow:0 0 22px rgba(216,107,255,.45)}
+.bar{width:72px;height:4px;border-radius:4px;background:var(--accent);margin:14px auto 0}
+.f{width:100%;box-sizing:border-box;background:#121212;border:1px solid #2A2A2A;border-radius:8px;padding:12px 14px;color:#F2F5F8;font:500 15px 'Space Grotesk',sans-serif;min-height:46px}
+.lbl{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:#C9D1DB;min-width:0}
+.ib{width:44px;height:44px;border-radius:22px;border:1px solid #2A2A2A;background:#161616;display:inline-flex;align-items:center;justify-content:center;color:#F2F5F8}
+@keyframes gl{0%,91%,100%{transform:none;text-shadow:0 0 24px rgba(216,107,255,.5)}92%{transform:translate(-4px,1px);text-shadow:4px 0 #38E1FF,-4px 0 var(--accent)}95%{transform:translate(3px,-1px) skewX(-6deg);text-shadow:-3px 0 #38E1FF,3px 0 var(--accent)}}
+.glitch{animation:gl 4.5s infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-14px) rotate(var(--r))}}.float{position:absolute;width:136px;height:240px;border-radius:14px;background:#121212;border:1px solid #2A2A2A;opacity:.35;animation:bob 6s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}.caret{display:inline-block;width:2px;height:1em;margin-left:3px;vertical-align:-.15em;background:var(--accent);animation:blink 1s steps(1) infinite}
+.ready .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}.ready .reveal.in{opacity:1;transform:none}
+@keyframes shn{0%,70%{left:-60%}100%{left:130%}}.shine{position:relative;overflow:hidden}.shine::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shn 4s ease-in-out infinite}
+@keyframes pl{0%,100%{box-shadow:0 0 0 0 rgba(216,107,255,.6)}50%{box-shadow:0 0 0 8px rgba(216,107,255,0)}}.pulse{animation:pl 2s infinite}
+@media (max-width: 640px){.hero-sec{min-height:0!important}.sec{padding:56px 18px!important;gap:28px!important}.float{display:none}.hero-in{padding:44px 18px!important;gap:14px!important}.hstats{grid-template-columns:1fr!important;gap:14px!important}.hstats .card{padding:30px 16px!important}.hstats .num{font-size:34px!important}.two{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pop{transform:none!important}.vid{max-height:440px!important}.vid:hover{border-color:rgba(216,107,255,.5)!important}.sh{font-size:28px!important}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.ready .reveal{opacity:1;transform:none}}
+.abt-ph{flex:0 1 300px;max-width:300px;width:100%;margin:0 auto;padding:3px;border-radius:20px;background:linear-gradient(140deg,#D86BFF,#8E5BB0 45%,#D86BFF);animation:abtGlow 3.2s ease-in-out infinite}
+.abt-ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:17px;background:#0A0A0A}
+@keyframes abtGlow{0%,100%{box-shadow:0 0 18px rgba(216,107,255,.45),0 0 44px rgba(216,107,255,.2)}50%{box-shadow:0 0 28px rgba(216,107,255,.75),0 0 70px rgba(216,107,255,.35)}}
+@media (prefers-reduced-motion: reduce){.abt-ph{animation:none;box-shadow:0 0 24px rgba(216,107,255,.55)}}
+.ggrid{width:100%;max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"a big big b" "c big big d";gap:16px}
+.gimg{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(216,107,255,.18);box-shadow:0 12px 40px rgba(0,0,0,.45);aspect-ratio:1/1;cursor:zoom-in;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform .25s ease,box-shadow .3s ease,border-color .3s ease;outline:none}
+.gimg.g-big{aspect-ratio:auto;border-radius:20px}
+.gimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}
+.gimg::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(216,107,255,.28),transparent 55%);opacity:0;transition:opacity .3s}
+.gimg:hover,.gimg:focus-visible{--ty:-6px;border-color:rgba(216,107,255,.65);box-shadow:0 22px 55px rgba(216,107,255,.22),0 0 0 1px rgba(216,107,255,.35)}
+.gimg:hover img,.gimg:focus-visible img{transform:scale(1.07);filter:saturate(1.15) brightness(1.08)}
+.gimg:hover::after{opacity:1}
+.gimg figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;display:flex;flex-direction:column;gap:3px;z-index:2}
+.gimg figcaption span{font-size:10px;font-weight:500;letter-spacing:.08em;color:#E9B8FF;max-height:0;opacity:0;overflow:hidden;transition:max-height .3s,opacity .3s}
+.gimg:hover figcaption span{max-height:16px;opacity:1}
+.g-big figcaption{font-size:15px;padding:50px 22px 18px}
+.gexp{position:absolute;top:10px;right:10px;z-index:2;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(10,10,10,.6);border:1px solid rgba(216,107,255,.5);color:#fff;font-size:14px;opacity:0;transform:scale(.8);transition:opacity .25s,transform .25s}
+.gimg:hover .gexp{opacity:1;transform:scale(1)}
+.lb{position:fixed;inset:0;z-index:1000;background:rgba(6,4,10,.93);backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;opacity:0;pointer-events:none;transition:opacity .25s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:min(90vw,1100px);max-height:76vh;border-radius:14px;box-shadow:0 0 70px rgba(216,107,255,.35);transform:scale(.95);transition:transform .3s}
+.lb.open img{transform:scale(1)}
+.lb-cap{display:flex;gap:14px;align-items:baseline;color:#fff;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.lb-cap span{color:#8A929E;font-size:12px}
+.lbx{position:absolute;background:rgba(20,20,24,.8);border:1px solid rgba(216,107,255,.5);color:#fff;border-radius:50%;width:46px;height:46px;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.lbx:hover{background:#D86BFF;color:#0A0A0A}
+.lb-close{top:18px;right:18px;font-size:16px}.lb-prev{left:18px;top:50%;transform:translateY(-50%)}.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+@media (max-width:640px){.ggrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"big big" "a b" "c d";gap:12px}.gimg.g-big{aspect-ratio:4/3}.lb-prev,.lb-next{top:auto;bottom:22px;transform:none}}
+@media (prefers-reduced-motion: reduce){.gimg,.gimg img,.lb,.lb img{transition:none}}
+</style>
+<style>html,body{margin:0;background:#0A0A0A}</style>
+</head>
+<body>
+<div id="root" class=" grid-bg" style="--accent: #D86BFF; font-family: 'Space Grotesk', system-ui, sans-serif; color: #F2F5F8; min-width: 0">
+
+  <section id="top" class="hero-sec" style="position: relative; overflow: hidden; min-height: 680px; display: flex; flex-direction: column; justify-content: center">
+    <div aria-hidden="true">
+      <div class="float" style="--r: -8deg; top: 12%; left: 5%"></div>
+      <div class="float" style="--r: 6deg; top: 52%; left: 10%; animation-delay: 1.5s"></div>
+      <div class="float" style="--r: 8deg; top: 10%; right: 6%; animation-delay: .8s"></div>
+      <div class="float" style="--r: -6deg; top: 50%; right: 9%; animation-delay: 2.2s"></div>
+    </div>
+    <div class="hero-in" style="position: relative; max-width: 1040px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+      <div role="img" aria-label="Subi Tech logo" style="width: 140px; height: 140px; border-radius: 70px; background: #000000; border: 2px solid #2A2A2A; box-shadow: 0 0 30px rgba(216,107,255,.18); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px"><span class="glitch" aria-hidden="true" style="font-family: 'Rubik Glitch', sans-serif; font-size: 34px; line-height: 1; letter-spacing: 2px; color: #FFFFFF; animation-delay: .6s">SUBI</span><span aria-hidden="true" style="width: 78px; height: 2px; border-radius: 2px; background: #D86BFF"></span><span class="glitch" aria-hidden="true" style="font-family: 'Rubik Glitch', sans-serif; font-size: 34px; line-height: 1; letter-spacing: 2px; color: #FFFFFF; animation-delay: .6s">TECH</span></div>
+      <h1 class="glitch" style="margin: 0; font-family: 'Rubik Glitch', sans-serif; font-weight: 400; font-size: clamp(40px, 8vw, 96px); line-height: 1; letter-spacing: 2px">SUBI TECH</h1>
+      <p style="margin: 0; font-size: 18px; color: #B8BFC9; min-height: 26px" aria-label="All things tech, tested by Subi."><span id="typed" aria-hidden="true">All things tech, tested by Subi.</span><span class="caret" aria-hidden="true"></span></p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
+        <a class="ib" href="https://www.tiktok.com/@subi.tech1" aria-label="TikTok"><img src="img/tiktok.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+        <a class="ib" href="https://www.instagram.com/subi.tech1" aria-label="Instagram"><img src="img/instagram.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+        <a class="ib" href="https://linktr.ee/subitech.collabs" aria-label="Linktree"><img src="img/linktree.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+      </div>
+      <span style="font-size: 13px; color: #8A929E">@subi.tech1</span>
+      <a href="mailto:subitech.collabs@gmail.com" style="margin-top: 8px; color: #B8BFC9; font-size: 14px; text-decoration: none">✉ subitech.collabs@gmail.com</a>
+      <a href="#contact" class="shine" style="background: #D86BFF; color: #0A0A0A; text-decoration: none; font-weight: 700; font-size: 15px; padding: 13px 24px; border-radius: 8px">Let's work together</a>
+    </div>
+  </section>
+
+  <section id="content">
+    <div class="reveal sec " data-rv="content" style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+      <div style="text-align: center"><h2 class="sh">Featured Content</h2><p style="margin: 10px 0 0; font-size: 15px; color: #8A929E">The latest drops from @subi.tech1</p><div class="bar"></div></div>
+      <div class="two" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px">
+        
+          <a class="card vid" href="https://www.tiktok.com/t/ZPFbW5kry/" target="_blank" rel="noopener" style="position: relative; display: block; aspect-ratio: 9 / 16; max-height: 520px; overflow: hidden; padding: 0; text-decoration: none; color: inherit; background: #111 url('img/video-setup.jpg') center / cover no-repeat"><span class="ib" style="position: absolute; z-index: 2; top: 10px; right: 10px; width: 28px; height: 28px; font-size: 13px"><img src="img/tiktok.png" alt="" style="width: 14px; height: 14px; object-fit: contain"></span><span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #8A929E"></span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 14px 14px; background: linear-gradient(transparent, rgba(0,0,0,.8)); display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 14px; font-weight: 700; color: #fff">▶ 20.9K views</span><span style="font-size: 13px; color: #C9D1DB">Purple desk setup</span></span></a>
+        
+          <a class="card vid" href="https://www.tiktok.com/t/ZPFbnwN3T/" target="_blank" rel="noopener" style="position: relative; display: block; aspect-ratio: 9 / 16; max-height: 520px; overflow: hidden; padding: 0; text-decoration: none; color: inherit; background: #111 url('img/video-controller.jpg') center / cover no-repeat"><span class="ib" style="position: absolute; z-index: 2; top: 10px; right: 10px; width: 28px; height: 28px; font-size: 13px"><img src="img/tiktok.png" alt="" style="width: 14px; height: 14px; object-fit: contain"></span><span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #8A929E"></span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 14px 14px; background: linear-gradient(transparent, rgba(0,0,0,.8)); display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 14px; font-weight: 700; color: #fff">▶ Watch on TikTok</span><span style="font-size: 13px; color: #C9D1DB">G7 Pro controller</span></span></a>
+        
+          <a class="card vid" href="#content" target="_self" rel="noopener" style="position: relative; display: block; aspect-ratio: 9 / 16; max-height: 520px; overflow: hidden; padding: 0; text-decoration: none; color: inherit; background: #111 url('') center / cover no-repeat"><span class="ib" style="position: absolute; z-index: 2; top: 10px; right: 10px; width: 28px; height: 28px; font-size: 13px"><img src="img/tiktok.png" alt="" style="width: 14px; height: 14px; object-fit: contain"></span><span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #8A929E">[TIKTOK VIDEO]</span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 14px 14px; background: linear-gradient(transparent, rgba(0,0,0,.8)); display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 14px; font-weight: 700; color: #fff"></span><span style="font-size: 13px; color: #C9D1DB">Keyboard sound test</span></span></a>
+        
+          <a class="card vid" href="#content" target="_self" rel="noopener" style="position: relative; display: block; aspect-ratio: 9 / 16; max-height: 520px; overflow: hidden; padding: 0; text-decoration: none; color: inherit; background: #111 url('') center / cover no-repeat"><span class="ib" style="position: absolute; z-index: 2; top: 10px; right: 10px; width: 28px; height: 28px; font-size: 13px"><img src="img/tiktok.png" alt="" style="width: 14px; height: 14px; object-fit: contain"></span><span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #8A929E">[TIKTOK VIDEO]</span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 14px 14px; background: linear-gradient(transparent, rgba(0,0,0,.8)); display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 14px; font-weight: 700; color: #fff"></span><span style="font-size: 13px; color: #C9D1DB">Unboxing</span></span></a>
+        
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="surface">
+    <div class="reveal sec " data-rv="pricing" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 44px">
+      <div style="text-align: center"><h2 class="sh">Partnership Rates</h2><p style="margin: 10px 0 0; font-size: 15px; color: #8A929E">Packages built to fit your launch</p><div class="bar"></div></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; align-items: center">
+        <div class="card" style="background: #0F0F0F; padding: 28px 22px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px">
+          <div style="font-size: 14px; color: #B8BFC9">Single Drop</div><div style="font-size: 30px; font-weight: 700">Product exchange</div><div style="font-size: 12px; color: #B8BFC9">Send your product, get 1 video. No fee.</div>
+          <ul style="list-style: none; margin: 14px 0 0; padding: 0; width: 100%; text-align: left; font-size: 13px; color: #C9D1DB; display: flex; flex-direction: column; gap: 10px"><li>✓ 1 short-form video</li><li>✓ Paid in product, not cash</li><li>✓ Posted to TikTok</li><li>✓ Product showcase</li><li>✓ Link in bio</li></ul>
+          <div style="width: 100%; border-top: 1px solid #2A2A2A; margin-top: 14px; padding-top: 12px; text-align: left; font-size: 12px; color: #6B7380">Usage rights not included</div>
+          <a href="#contact" style="width: 100%; box-sizing: border-box; margin-top: 10px; border: 1px solid #F2F5F8; color: #F2F5F8; text-decoration: none; font-weight: 700; font-size: 14px; padding: 11px; border-radius: 8px">Get started</a>
+        </div>
+        <div class="card pop" style="position: relative; background: #171717; border: 2px solid #D86BFF; padding: 40px 22px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; transform: scale(1.04)">
+          <span class="pulse" style="position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: #D86BFF; color: #0A0A0A; font-size: 11px; font-weight: 700; letter-spacing: 1px; padding: 5px 12px; border-radius: 999px; white-space: nowrap">★ MOST POPULAR</span>
+          <div style="font-size: 14px; color: #B8BFC9">Setup Series</div><div style="font-size: 38px; font-weight: 700">$120</div><div style="font-size: 12px; color: #6B7380">2 videos · $60/video</div>
+          <ul style="list-style: none; margin: 14px 0 0; padding: 0; width: 100%; text-align: left; font-size: 13px; color: #C9D1DB; display: flex; flex-direction: column; gap: 10px"><li>✓ 2 short-form videos</li><li>✓ Posted to TikTok + Instagram</li><li>✓ Sound test + setup glow-up</li><li>✓ Link in bio</li><li>✓ Story shoutout</li></ul>
+          <div style="width: 100%; border-top: 1px solid #2A2A2A; margin-top: 14px; padding-top: 12px; text-align: left; font-size: 12px; color: #C9D1DB">30-day organic usage included</div>
+          <a href="#contact" class="shine" style="width: 100%; box-sizing: border-box; margin-top: 10px; background: #D86BFF; color: #0A0A0A; text-decoration: none; font-weight: 700; font-size: 14px; padding: 12px; border-radius: 8px">Get started</a>
+        </div>
+        <div class="card" style="background: #0F0F0F; padding: 28px 22px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px">
+          <div style="font-size: 14px; color: #B8BFC9">Full Launch</div><div style="font-size: 34px; font-weight: 700">$165</div><div style="font-size: 12px; color: #6B7380">3 videos · $55/video</div>
+          <ul style="list-style: none; margin: 14px 0 0; padding: 0; width: 100%; text-align: left; font-size: 13px; color: #C9D1DB; display: flex; flex-direction: column; gap: 10px"><li>✓ 3 short-form videos</li><li>✓ Posted to TikTok + Instagram</li><li>✓ Creative direction call</li><li>✓ Link in bio</li><li>✓ Story shoutout</li></ul>
+          <div style="width: 100%; border-top: 1px solid #2A2A2A; margin-top: 14px; padding-top: 12px; text-align: left; font-size: 12px; color: #C9D1DB">30-day organic usage included</div>
+          <a href="#contact" style="width: 100%; box-sizing: border-box; margin-top: 10px; border: 1px solid #F2F5F8; color: #F2F5F8; text-decoration: none; font-weight: 700; font-size: 14px; padding: 11px; border-radius: 8px">Get started</a>
+        </div>
+        <div class="card" style="background: #0F0F0F; padding: 28px 22px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px">
+          <div style="font-size: 14px; color: #B8BFC9">Brand Partner</div><div style="font-size: 34px; font-weight: 700">$250</div><div style="font-size: 12px; color: #6B7380">5 videos · $50/video</div>
+          <ul style="list-style: none; margin: 14px 0 0; padding: 0; width: 100%; text-align: left; font-size: 13px; color: #C9D1DB; display: flex; flex-direction: column; gap: 10px"><li>✓ 5 short-form videos</li><li>✓ Full creative control</li><li>✓ Priority scheduling</li><li>✓ Link in bio for 30 days</li><li>✓ Monthly content plan</li></ul>
+          <div style="width: 100%; border-top: 1px solid #2A2A2A; margin-top: 14px; padding-top: 12px; text-align: left; font-size: 12px; color: #C9D1DB">30-day organic usage included</div>
+          <a href="#contact" style="width: 100%; box-sizing: border-box; margin-top: 10px; border: 1px solid #F2F5F8; color: #F2F5F8; text-decoration: none; font-weight: 700; font-size: 14px; padding: 11px; border-radius: 8px">Get started</a>
+        </div>
+      </div>
+
+      <div style="max-width: 960px; width: 100%; margin: 40px auto 0; display: flex; flex-direction: column; gap: 22px">
+        <div style="text-align: center"><h3 style="margin: 0; font-size: 26px">How partnerships work</h3><p style="margin: 8px 0 0; font-size: 14px; color: #8A929E">What to expect before we get started</p></div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px">
+          
+            <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span class="ib" style="width: 34px; height: 34px; border-radius: 9px; color: #D86BFF">✎</span><h4 style="margin: 4px 0 0; font-size: 15px">Creative freedom</h4><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #B8BFC9">Videos are made in my own style. Send your product and key points, and I handle the rest.</p></div>
+          
+            <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span class="ib" style="width: 34px; height: 34px; border-radius: 9px; color: #D86BFF">↻</span><h4 style="margin: 4px 0 0; font-size: 15px">Revisions</h4><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #B8BFC9">Revision rounds depend on your package. Extra rounds available on request.</p></div>
+          
+            <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span class="ib" style="width: 34px; height: 34px; border-radius: 9px; color: #D86BFF">◷</span><h4 style="margin: 4px 0 0; font-size: 15px">Turnaround</h4><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #B8BFC9">About 2–3 business days from receiving the product to the first draft.</p></div>
+          
+            <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span class="ib" style="width: 34px; height: 34px; border-radius: 9px; color: #D86BFF">▣</span><h4 style="margin: 4px 0 0; font-size: 15px">Raw footage</h4><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #B8BFC9">Not included by default. Available as an add-on.</p></div>
+          
+            <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span class="ib" style="width: 34px; height: 34px; border-radius: 9px; color: #D86BFF">▤</span><h4 style="margin: 4px 0 0; font-size: 15px">Campaign metrics</h4><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #B8BFC9">A results report after posting, with views, engagement and clicks.</p></div>
+          
+            <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span class="ib" style="width: 34px; height: 34px; border-radius: 9px; color: #D86BFF">◇</span><h4 style="margin: 4px 0 0; font-size: 15px">Usage rights</h4><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #B8BFC9">Setup Series and up include 30 days of organic usage, so you can repost my video. Paid-ad usage is extra.</p></div>
+          
+        </div>
+        <p style="margin: 6px 0 0; text-align: center; font-size: 14px; color: #8A929E">Need something custom? Long-term and bulk deals are available.</p>
+        <a href="#contact" style="align-self: center; color: #F2F5F8; font-weight: 700; font-size: 14px; text-decoration: none">Ask for a custom package →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="analytics" class="surface" style="border-top: 1px solid #1E1E1E">
+    <div class="reveal sec " data-rv="analytics" style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 22px">
+      <div style="text-align: center; margin-bottom: 18px"><h2 class="sh">Audience &amp; Analytics</h2><p style="margin: 10px 0 0; font-size: 15px; color: #8A929E">Real numbers from TikTok Studio, so you know who you'll reach</p><div class="bar"></div></div>
+      <div class="two" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+        <div class="card" style="background: #0F0F0F; padding: 20px"><div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #B8BFC9"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path><path d="M16 4.5a3.5 3.5 0 0 1 0 7"></path><path d="M18 14.6c2 .7 3.2 2.5 3.5 5.4"></path></svg><span>TikTok followers</span></div><div style="font-size: 28px; font-weight: 700; margin-top: 8px">126</div><div style="font-size: 11px; color: #6B7380; margin-top: 2px">and growing</div></div>
+        <div class="card" style="background: #0F0F0F; padding: 20px"><div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #B8BFC9"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg><span>Post views</span></div><div style="font-size: 28px; font-weight: 700; margin-top: 8px">26.2K</div><div style="font-size: 11px; color: #6B7380; margin-top: 2px">last 365 days</div></div>
+        <div class="card" style="background: #0F0F0F; padding: 20px"><div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #B8BFC9"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"></path></svg><span>Engagement rate</span></div><div style="font-size: 28px; font-weight: 700; margin-top: 8px">3.0%</div><div style="font-size: 11px; color: #6B7380; margin-top: 2px">likes, comments, shares</div></div>
+        <div class="card" style="background: #0F0F0F; padding: 20px"><div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #B8BFC9"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="M10 9l5 3-5 3z"></path></svg><span>Top video</span></div><div style="font-size: 28px; font-weight: 700; margin-top: 8px">20.9K</div><div style="font-size: 11px; color: #6B7380; margin-top: 2px">views on one post</div></div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px">
+        <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+          <h3 style="margin: 0; font-size: 15px; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg>Gender <span style="font-size: 11px; font-weight: 400; color: #6B7380">viewers</span></h3>
+          <div style="height: 10px; border-radius: 5px; background: #2A2A2A; overflow: hidden; display: flex"><div style="width: 75%; background: #D86BFF"></div><div style="width: 22%; background: #8E5BB0"></div><div style="width: 3%; background: #4A4A4A"></div></div>
+          <div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>Male</span><strong style="color: #F2F5F8">75%</strong></div><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>Female</span><strong style="color: #F2F5F8">22%</strong></div><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>Other</span><strong style="color: #F2F5F8">3%</strong></div>
+        </div>
+        <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><h3 style="margin: 0; font-size: 15px; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Age <span style="font-size: 11px; font-weight: 400; color: #6B7380">viewers</span></h3><span style="font-size: 11px; font-weight: 700; padding: 4px 8px; border-radius: 999px; background: #D86BFF; color: #0A0A0A">58% aged 25–34</span></div>
+          <div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>18–24</span><strong style="color: #F2F5F8">21.1%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 21.1%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>25–34</span><strong style="color: #F2F5F8">58.2%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 58.2%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>35–44</span><strong style="color: #F2F5F8">12.7%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 12.7%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>45–54</span><strong style="color: #F2F5F8">4.7%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 4.7%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>55+</span><strong style="color: #F2F5F8">3.3%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 3.3%; background: #D86BFF; border-radius: 3px"></div></div></div>
+        </div>
+        <div class="card" style="background: #0F0F0F; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+          <h3 style="margin: 0; font-size: 15px; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Top locations <span style="font-size: 11px; font-weight: 400; color: #6B7380">viewers</span></h3>
+          <div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>United States</span><strong style="color: #F2F5F8">94.8%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 94.8%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>Canada</span><strong style="color: #F2F5F8">0.8%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 0.8%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>Puerto Rico</span><strong style="color: #F2F5F8">0.5%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 0.5%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>Brazil</span><strong style="color: #F2F5F8">0.3%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 0.3%; background: #D86BFF; border-radius: 3px"></div></div></div><div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 13px; color: #B8BFC9"><span>United Kingdom</span><strong style="color: #F2F5F8">0.3%</strong></div><div style="height: 6px; border-radius: 3px; background: #2A2A2A; overflow: hidden"><div style="height: 100%; width: 0.3%; background: #D86BFF; border-radius: 3px"></div></div></div>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px"><h3 style="margin: 0; font-size: 16px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg>Recent performance <span style="font-size: 12px; color: #6B7380; font-weight: 400">last 28 days</span></h3><span style="font-size: 12px; color: #8A929E">Nov 28 – Dec 25</span></div>
+      <div class="two" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px">
+        <div class="card" style="background: #0F0F0F; padding: 16px"><div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #B8BFC9"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg><span>Post views</span></div><div style="font-size: 22px; font-weight: 700; margin-top: 6px">17K</div><div style="font-size: 11px; color: #D86BFF; margin-top: 4px">+16.8K</div></div>
+        <div class="card" style="background: #0F0F0F; padding: 16px"><div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #B8BFC9"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"></path></svg><span>Likes</span></div><div style="font-size: 22px; font-weight: 700; margin-top: 6px">196</div><div style="font-size: 11px; color: #D86BFF; margin-top: 4px">+194</div></div>
+        <div class="card" style="background: #0F0F0F; padding: 16px"><div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #B8BFC9"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="10" r="3"></circle><path d="M6.5 18.5c1.3-2 3.2-3 5.5-3s4.2 1 5.5 3"></path></svg><span>Profile views</span></div><div style="font-size: 22px; font-weight: 700; margin-top: 6px">91</div><div style="font-size: 11px; color: #D86BFF; margin-top: 4px">+66</div></div>
+        <div class="card" style="background: #0F0F0F; padding: 16px"><div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #B8BFC9"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"></path><path d="M12 3v12M7 8l5-5 5 5"></path></svg><span>Shares</span></div><div style="font-size: 22px; font-weight: 700; margin-top: 6px">4</div><div style="font-size: 11px; color: #D86BFF; margin-top: 4px">+4</div></div>
+        <div class="card" style="background: #0F0F0F; padding: 16px"><div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #B8BFC9"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D86BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-5.4A8 8 0 1 1 21 12z"></path></svg><span>Comments</span></div><div style="font-size: 22px; font-weight: 700; margin-top: 6px">2</div><div style="font-size: 11px; color: #D86BFF; margin-top: 4px">—</div></div>
+      </div>
+      <p style="margin: 14px 0 0; text-align: center; font-size: 12px; color: #6B7380">Numbers from TikTok Studio. Full analytics screenshots available on request.</p>
+    </div>
+  </section>
+
+  <section id="about" class="surface" style="border-top: 1px solid #1E1E1E">
+    <div class="reveal sec " data-rv="about" style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+      <div style="text-align: center"><h2 class="sh">About Me</h2><div class="bar"></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: center">
+        <div class="abt-ph"><img src="img/about-setup.jpg" alt="Subi Tech desk setup with purple lighting, dual monitors and a mechanical keyboard"></div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+          <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #C9D1DB">Hey, I'm Cesar, the creator behind Subi Tech. After years of making product videos for big-name brands, I'm now putting that experience into what I love most: desk setups and the gear that makes them.</p>
+          <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #C9D1DB">From mechanical keyboards and gaming mice to controllers and lighting, I test every product on my own setup and show how it really looks, sounds and feels. No hype, no fluff, just honest takes my audience can trust before they buy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="reveal sec " data-rv="gallery" style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 44px">
+      <div style="text-align: center"><h2 class="sh">Your Product, In Detail</h2><p style="margin: 10px 0 0; font-size: 15px; color: #8A929E">A look at the setup, the products and the process</p><div class="bar"></div></div>
+      <div class="ggrid">
+        <figure class="gimg g-big" data-lb="0" role="button" tabindex="0" aria-label="View the setup photo" style="margin: 0; grid-area: big"><img src="img/gallery-setup.jpg" alt="Subi Tech desk setup with purple-lit PC" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>The setup<span>Tap to view</span></figcaption></figure>
+        <figure class="gimg g-a" data-lb="1" role="button" tabindex="0" aria-label="View product close-up photo" style="margin: 0; grid-area: a"><img src="img/gallery-mouse.jpg" alt="Gaming mouse with glowing purple lights" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Product close-up<span>Tap to view</span></figcaption></figure>
+        <figure class="gimg g-b" data-lb="2" role="button" tabindex="0" aria-label="View keyboard detail photo" style="margin: 0; grid-area: b"><img src="img/gallery-keyboard.jpg" alt="AULA F87 Pro keyboard with purple backlight" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Keyboard detail<span>Tap to view</span></figcaption></figure>
+        <figure class="gimg g-c" data-lb="3" role="button" tabindex="0" aria-label="View unboxing photo" style="margin: 0; grid-area: c"><img src="img/gallery-unboxing.jpg" alt="AULA F87 keyboard box on the desk" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Unboxing<span>Tap to view</span></figcaption></figure>
+        <figure class="gimg g-d" data-lb="4" role="button" tabindex="0" aria-label="View gear shot photo" style="margin: 0; grid-area: d"><img src="img/gallery-controller.jpg" alt="Custom controller with swappable faceplate" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Gear shot<span>Tap to view</span></figcaption></figure>
+      </div>
+    </div>
+    <div class="lb " aria-hidden="true">
+      <button class="lbx lb-close" data-lbx="close" aria-label="Close">✕</button>
+      <button class="lbx lb-prev" data-lbx="prev" aria-label="Previous photo">‹</button>
+      <img src="img/gallery-setup.jpg" alt="">
+      <button class="lbx lb-next" data-lbx="next" aria-label="Next photo">›</button>
+      <div class="lb-cap"><strong></strong><span></span></div>
+    </div>
+  </section>
+
+  <section id="contact" style="position: relative; border-top: 1px solid #1E1E1E">
+    <div class="reveal sec " data-rv="contact" style="max-width: 700px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 30px">
+      <div style="text-align: center"><h2 class="sh" style="font-size: clamp(34px, 4.6vw, 56px)">Let's build something</h2><p style="margin: 14px auto 0; font-size: 16px; color: #B8BFC9; max-width: 520px">Want to reach a tech audience that actually buys? Tell me about your product.</p></div>
+      <form style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+        <label class="lbl">Name *<input class="f" type="text" name="name" placeholder="Your name"></label>
+        <label class="lbl">Email *<input class="f" type="email" name="email" placeholder="you@company.com"></label>
+        <label class="lbl" style="grid-column: 1 / -1">Company / brand<input class="f" type="text" name="company" placeholder="Your company name"></label>
+        <label class="lbl" style="grid-column: 1 / -1">Product category<select class="f" name="category"><option>Select a category...</option><option>Keyboards</option><option>Mice</option><option>Controllers</option><option>Headsets</option><option>Monitors</option><option>Lighting</option><option>Desk accessories</option><option>Microphones</option><option>Chargers &amp; hubs</option><option>Other</option></select></label>
+        <label class="lbl" style="grid-column: 1 / -1">Package<select class="f" name="package"><option>Select a package...</option><option>Single Drop (product exchange)</option><option>Setup Series</option><option>Full Launch</option><option>Brand Partner</option><option>Custom</option></select></label>
+        <label class="lbl" style="grid-column: 1 / -1">Message *<textarea class="f" name="message" rows="5" placeholder="Tell me about your product..."></textarea></label>
+        <button type="button" class="shine" style="grid-column: 1 / -1; background: #D86BFF; color: #0A0A0A; border: 0; font: 700 15px 'Space Grotesk', sans-serif; padding: 13px; border-radius: 8px; cursor: pointer; min-height: 48px">Send message ➤</button>
+      </form>
+      <p style="margin: 0; text-align: center; font-size: 13px; color: #8A929E">I usually reply within 48 hours.</p>
+      <div style="display: flex; justify-content: center; gap: 10px">
+        <a class="ib" href="https://www.tiktok.com/@subi.tech1" aria-label="TikTok"><img src="img/tiktok.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+        <a class="ib" href="https://www.instagram.com/subi.tech1" aria-label="Instagram"><img src="img/instagram.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+        <a class="ib" href="https://linktr.ee/subitech.collabs" aria-label="Linktree"><img src="img/linktree.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+      </div>
+      <p style="margin: 0; text-align: center; font-size: 12px; color: #6B7380">© 2026 Subi Tech. All rights reserved.</p>
+    </div>
+  </section>
+
+</div>
+<script>
+(function () {
+  var root = document.getElementById('root');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Typed tagline and section reveal
+  var typed = document.getElementById('typed');
+  if (!reduce && 'IntersectionObserver' in window) {
+    root.classList.add('ready');
+    var full = typed.textContent, n = 0; typed.textContent = '';
+    var t = setInterval(function () { n++; typed.textContent = full.slice(0, n); if (n >= full.length) clearInterval(t); }, 60);
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.05 });
+    root.querySelectorAll('[data-rv]').forEach(function (el) { io.observe(el); });
+  }
+  // Gallery lightbox
+  var gal = [{"src":"img/gallery-setup.jpg","alt":"Subi Tech desk setup with purple-lit PC","cap":"The setup"},{"src":"img/gallery-mouse.jpg","alt":"Gaming mouse with glowing purple lights","cap":"Product close-up"},{"src":"img/gallery-keyboard.jpg","alt":"AULA F87 Pro keyboard with purple backlight","cap":"Keyboard detail"},{"src":"img/gallery-unboxing.jpg","alt":"AULA F87 keyboard box on the desk","cap":"Unboxing"},{"src":"img/gallery-controller.jpg","alt":"Custom controller with swappable faceplate","cap":"Gear shot"}];
+  var lb = document.querySelector('.lb'), img = lb.querySelector('img'), cap = lb.querySelector('.lb-cap strong'), pos = lb.querySelector('.lb-cap span'), cur = -1;
+  function show(i) {
+    cur = (i + gal.length) % gal.length; var g = gal[cur];
+    img.src = g.src; img.alt = g.alt; cap.textContent = g.cap; pos.textContent = (cur + 1) + ' / ' + gal.length;
+    lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
+  }
+  function hide() { cur = -1; lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); }
+  root.addEventListener('click', function (e) {
+    var x = e.target.closest('[data-lbx]');
+    if (x) { var k = x.getAttribute('data-lbx'); if (k === 'close') hide(); else show(cur + (k === 'next' ? 1 : -1)); return; }
+    if (cur >= 0 && e.target === lb) { hide(); return; }
+    var f = e.target.closest('[data-lb]'); if (f) show(+f.getAttribute('data-lb'));
+  });
+  window.addEventListener('keydown', function (e) {
+    if (cur < 0) { var f = e.target.closest && e.target.closest('[data-lb]'); if (f && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); show(+f.getAttribute('data-lb')); } return; }
+    if (e.key === 'Escape') hide(); else if (e.key === 'ArrowRight') show(cur + 1); else if (e.key === 'ArrowLeft') show(cur - 1);
+  });
+  // Tilt and glow on gallery photos
+  root.addEventListener('mousemove', function (e) {
+    var f = e.target.closest('.gimg'); if (!f) return;
+    var b = f.getBoundingClientRect(), px = (e.clientX - b.left) / b.width, py = (e.clientY - b.top) / b.height;
+    f.style.setProperty('--mx', px * 100 + '%'); f.style.setProperty('--my', py * 100 + '%');
+    if (!reduce) { f.style.setProperty('--ry', (px - .5) * 8 + 'deg'); f.style.setProperty('--rx', (.5 - py) * 8 + 'deg'); }
+  });
+  root.addEventListener('mouseout', function (e) {
+    var f = e.target.closest('.gimg'); if (!f || f.contains(e.relatedTarget)) return;
+    f.style.setProperty('--rx', '0deg'); f.style.setProperty('--ry', '0deg');
+  });
+  // Contact form opens an email to Subi Tech
+  var form = root.querySelector('form');
+  if (form) {
+    var btn = form.querySelector('button'); btn.type = 'submit';
+    form.querySelectorAll('[name=name],[name=email],[name=message]').forEach(function (el) { el.required = true; });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = function (n) { var el = form.elements[n]; return el ? el.value.trim() : ''; };
+      var pick = function (n) { var s = v(n); return /^Select/.test(s) ? '' : s; };
+      var body = 'Name: ' + v('name') + '\nEmail: ' + v('email') + '\nCompany: ' + v('company') +
+        '\nProduct category: ' + pick('category') + '\nPackage: ' + pick('package') + '\n\n' + v('message');
+      var subject = 'Collab inquiry' + (v('company') ? ' from ' + v('company') : '');
+      window.location.href = 'mailto:subitech.collabs@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+  }
+})();
+</script>
+</body>
+</html>
