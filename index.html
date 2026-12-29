@@ -47,20 +47,15 @@ a{color:#D86BFF}a:hover{color:#EBA8FF}
 .abt-ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:17px;background:#0A0A0A}
 @keyframes abtGlow{0%,100%{box-shadow:0 0 18px rgba(216,107,255,.45),0 0 44px rgba(216,107,255,.2)}50%{box-shadow:0 0 28px rgba(216,107,255,.75),0 0 70px rgba(216,107,255,.35)}}
 @media (prefers-reduced-motion: reduce){.abt-ph{animation:none;box-shadow:0 0 24px rgba(216,107,255,.55)}}
-.ggrid{width:100%;max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"a big big b" "c big big d";gap:16px}
-.gimg{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(216,107,255,.18);box-shadow:0 12px 40px rgba(0,0,0,.45);aspect-ratio:1/1;cursor:zoom-in;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform .25s ease,box-shadow .3s ease,border-color .3s ease;outline:none}
+.ggrid{width:100%;max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"a big big b" "c big big d";gap:16px}
+.gimg{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(216,107,255,.18);box-shadow:0 12px 40px rgba(0,0,0,.45);aspect-ratio:1/1;cursor:default;transition:transform .25s ease,box-shadow .3s ease,border-color .3s ease;outline:none}
 .gimg.g-big{aspect-ratio:auto;border-radius:20px}
 .gimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}
 .gimg::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(216,107,255,.28),transparent 55%);opacity:0;transition:opacity .3s}
-.gimg:hover,.gimg:focus-visible{--ty:-6px;border-color:rgba(216,107,255,.65);box-shadow:0 22px 55px rgba(216,107,255,.22),0 0 0 1px rgba(216,107,255,.35)}
-.gimg:hover img,.gimg:focus-visible img{transform:scale(1.07);filter:saturate(1.15) brightness(1.08)}
-.gimg:hover::after{opacity:1}
-.gimg figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;display:flex;flex-direction:column;gap:3px;z-index:2}
+.gimg figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:11px;font-weight:700;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase;color:#fff;display:flex;flex-direction:column;gap:3px;z-index:2}
 .gimg figcaption span{font-size:10px;font-weight:500;letter-spacing:.08em;color:#E9B8FF;max-height:0;opacity:0;overflow:hidden;transition:max-height .3s,opacity .3s}
-.gimg:hover figcaption span{max-height:16px;opacity:1}
 .g-big figcaption{font-size:15px;padding:50px 22px 18px}
 .gexp{position:absolute;top:10px;right:10px;z-index:2;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(10,10,10,.6);border:1px solid rgba(216,107,255,.5);color:#fff;font-size:14px;opacity:0;transform:scale(.8);transition:opacity .25s,transform .25s}
-.gimg:hover .gexp{opacity:1;transform:scale(1)}
 .lb{position:fixed;inset:0;z-index:1000;background:rgba(6,4,10,.93);backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;opacity:0;pointer-events:none;transition:opacity .25s}
 .lb.open{opacity:1;pointer-events:auto}
 .lb img{max-width:min(90vw,1100px);max-height:76vh;border-radius:14px;box-shadow:0 0 70px rgba(216,107,255,.35);transform:scale(.95);transition:transform .3s}
@@ -209,6 +204,29 @@ form.is-sent > :not(.sent-ov){display:none!important}
   </section>
 
 
+
+  <section id="contact" style="position: relative; border-top: 1px solid #1E1E1E">
+    <div class="reveal sec " data-rv="contact" style="max-width: 700px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 30px">
+      <div style="text-align: center"><h2 class="sh" style="font-size: clamp(34px, 4.6vw, 56px)">Let's build something</h2><p style="margin: 14px auto 0; font-size: 16px; color: #B8BFC9; max-width: 520px">Want to reach a tech audience that actually buys? Tell me about your product.</p></div>
+      <form style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+        <label class="lbl">Name *<input class="f" type="text" name="name" placeholder="Your name"></label>
+        <label class="lbl">Email *<input class="f" type="email" name="email" placeholder="you@company.com"></label>
+        <label class="lbl" style="grid-column: 1 / -1">Company / brand<input class="f" type="text" name="company" placeholder="Your company name"></label>
+        <label class="lbl" style="grid-column: 1 / -1">Product category<select class="f" name="category"><option>Select a category...</option><option>Keyboards</option><option>Mice</option><option>Controllers</option><option>Headsets</option><option>Monitors</option><option>Lighting</option><option>Desk accessories</option><option>Microphones</option><option>Chargers &amp; hubs</option><option>Other</option></select></label>
+        <label class="lbl" style="grid-column: 1 / -1">Package<select class="f" name="package"><option>Select a package...</option><option>Single Drop (product exchange)</option><option>Setup Series</option><option>Full Launch</option><option>Brand Partner</option><option>Custom</option></select></label>
+        <label class="lbl" style="grid-column: 1 / -1">Message *<textarea class="f" name="message" rows="5" placeholder="Tell me about your product..."></textarea></label>
+        <button type="button" class="shine" style="grid-column: 1 / -1; background: #D86BFF; color: #0A0A0A; border: 0; font: 700 15px 'Space Grotesk', sans-serif; padding: 13px; border-radius: 8px; cursor: pointer; min-height: 48px">Send message ➤</button>
+      </form>
+      <p style="margin: 0; text-align: center; font-size: 13px; color: #8A929E">I usually reply within 24 hours.</p>
+      <div style="display: flex; justify-content: center; gap: 10px">
+      <a class="ib" href="https://www.tiktok.com/@subi.tech1" aria-label="TikTok"><img src="img/tiktok.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+      <a class="ib" href="https://www.instagram.com/subi.tech1" aria-label="Instagram"><img src="img/instagram.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+      <a class="ib" href="https://linktr.ee/subitech.collabs" aria-label="Linktree"><img src="img/linktree.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
+      </div>
+      <p style="margin: 0; text-align: center; font-size: 12px; color: #6B7380">© 2026 Subi Tech. All rights reserved.</p>
+    </div>
+  </section>
+
   <section id="analytics" class="surface" style="border-top: 1px solid #1E1E1E">
     <div class="reveal sec " data-rv="analytics" style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 22px">
       <div style="text-align: center; margin-bottom: 18px"><h2 class="sh">Audience &amp; Analytics</h2><p style="margin: 10px 0 0; font-size: 15px; color: #8A929E">Real numbers from TikTok Studio, so you know who you'll reach</p><div class="bar"></div></div>
@@ -262,43 +280,15 @@ form.is-sent > :not(.sent-ov){display:none!important}
     <div class="reveal sec " data-rv="gallery" style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 44px">
       <div style="text-align: center"><h2 class="sh">Your Product, In Detail</h2><p style="margin: 10px 0 0; font-size: 15px; color: #8A929E">A look at the setup, the products and the process</p><div class="bar"></div></div>
       <div class="ggrid">
-        <figure class="gimg g-big" data-lb="0" role="button" tabindex="0" aria-label="View the setup photo" style="margin: 0; grid-area: big"><img src="img/gallery-setup.jpg" alt="Subi Tech desk setup with purple-lit PC" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>The setup<span>Tap to view</span></figcaption></figure>
-        <figure class="gimg g-a" data-lb="1" role="button" tabindex="0" aria-label="View product close-up photo" style="margin: 0; grid-area: a"><img src="img/gallery-mouse-v2.jpg" alt="AULA SC620 gaming mouse with glowing purple lights" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Product close-up<span>Tap to view</span></figcaption></figure>
-        <figure class="gimg g-b" data-lb="2" role="button" tabindex="0" aria-label="View keyboard detail photo" style="margin: 0; grid-area: b"><img src="img/gallery-keyboard-v2.jpg" alt="AULA F87 Pro keyboard with purple backlight" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Keyboard detail<span>Tap to view</span></figcaption></figure>
-        <figure class="gimg g-c" data-lb="3" role="button" tabindex="0" aria-label="View unboxing photo" style="margin: 0; grid-area: c"><img src="img/gallery-unboxing.jpg" alt="AULA F87 keyboard box on the desk" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Unboxing<span>Tap to view</span></figcaption></figure>
-        <figure class="gimg g-d" data-lb="4" role="button" tabindex="0" aria-label="View gear shot photo" style="margin: 0; grid-area: d"><img src="img/gallery-controller-v2.jpg" alt="GameSir G7 Pro controller with swappable faceplate" loading="lazy"><span class="gexp" aria-hidden="true">⤢</span><figcaption>Gear shot<span>Tap to view</span></figcaption></figure>
+        <figure class="gimg g-big" style="margin: 0; grid-area: big"><img src="img/gallery-setup.jpg" alt="Subi Tech desk setup with purple-lit PC" loading="lazy"></figure>
+        <figure class="gimg g-a" style="margin: 0; grid-area: a"><img src="img/gallery-mouse-v2.jpg" alt="AULA SC620 gaming mouse with glowing purple lights" loading="lazy"></figure>
+        <figure class="gimg g-b" style="margin: 0; grid-area: b"><img src="img/gallery-keyboard-v2.jpg" alt="AULA F87 Pro keyboard with purple backlight" loading="lazy"></figure>
+        <figure class="gimg g-c" style="margin: 0; grid-area: c"><img src="img/gallery-unboxing.jpg" alt="AULA F87 keyboard box on the desk" loading="lazy"></figure>
+        <figure class="gimg g-d" style="margin: 0; grid-area: d"><img src="img/gallery-controller-v2.jpg" alt="GameSir G7 Pro controller with swappable faceplate" loading="lazy"></figure>
       </div>
-    </div>
-    <div class="lb " aria-hidden="true">
-      <button class="lbx lb-close" data-lbx="close" aria-label="Close">✕</button>
-      <button class="lbx lb-prev" data-lbx="prev" aria-label="Previous photo">‹</button>
-      <img src="img/gallery-setup.jpg" alt="">
-      <button class="lbx lb-next" data-lbx="next" aria-label="Next photo">›</button>
-      <div class="lb-cap"><strong></strong><span></span></div>
     </div>
   </section>
 
-  <section id="contact" style="position: relative; border-top: 1px solid #1E1E1E">
-    <div class="reveal sec " data-rv="contact" style="max-width: 700px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 30px">
-      <div style="text-align: center"><h2 class="sh" style="font-size: clamp(34px, 4.6vw, 56px)">Let's build something</h2><p style="margin: 14px auto 0; font-size: 16px; color: #B8BFC9; max-width: 520px">Want to reach a tech audience that actually buys? Tell me about your product.</p></div>
-      <form style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
-        <label class="lbl">Name *<input class="f" type="text" name="name" placeholder="Your name"></label>
-        <label class="lbl">Email *<input class="f" type="email" name="email" placeholder="you@company.com"></label>
-        <label class="lbl" style="grid-column: 1 / -1">Company / brand<input class="f" type="text" name="company" placeholder="Your company name"></label>
-        <label class="lbl" style="grid-column: 1 / -1">Product category<select class="f" name="category"><option>Select a category...</option><option>Keyboards</option><option>Mice</option><option>Controllers</option><option>Headsets</option><option>Monitors</option><option>Lighting</option><option>Desk accessories</option><option>Microphones</option><option>Chargers &amp; hubs</option><option>Other</option></select></label>
-        <label class="lbl" style="grid-column: 1 / -1">Package<select class="f" name="package"><option>Select a package...</option><option>Single Drop (product exchange)</option><option>Setup Series</option><option>Full Launch</option><option>Brand Partner</option><option>Custom</option></select></label>
-        <label class="lbl" style="grid-column: 1 / -1">Message *<textarea class="f" name="message" rows="5" placeholder="Tell me about your product..."></textarea></label>
-        <button type="button" class="shine" style="grid-column: 1 / -1; background: #D86BFF; color: #0A0A0A; border: 0; font: 700 15px 'Space Grotesk', sans-serif; padding: 13px; border-radius: 8px; cursor: pointer; min-height: 48px">Send message ➤</button>
-      </form>
-      <p style="margin: 0; text-align: center; font-size: 13px; color: #8A929E">I usually reply within 24 hours.</p>
-      <div style="display: flex; justify-content: center; gap: 10px">
-        <a class="ib" href="https://www.tiktok.com/@subi.tech1" aria-label="TikTok"><img src="img/tiktok.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
-        <a class="ib" href="https://www.instagram.com/subi.tech1" aria-label="Instagram"><img src="img/instagram.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
-        <a class="ib" href="https://linktr.ee/subitech.collabs" aria-label="Linktree"><img src="img/linktree.png" alt="" style="width: 20px; height: 20px; object-fit: contain"></a>
-      </div>
-      <p style="margin: 0; text-align: center; font-size: 12px; color: #6B7380">© 2026 Subi Tech. All rights reserved.</p>
-    </div>
-  </section>
 
 </div>
 <script>
@@ -324,36 +314,6 @@ form.is-sent > :not(.sent-ov){display:none!important}
     };
     root.querySelectorAll('.reveal').forEach(function (sec) { sec.classList.add('in'); mark(sec, 0, 0); });
   }
-  // Gallery lightbox
-  var gal = [{"src":"img/gallery-setup.jpg","alt":"Subi Tech desk setup with purple-lit PC","cap":"The setup"},{"src":"img/gallery-mouse-v2.jpg","alt":"AULA SC620 gaming mouse with glowing purple lights","cap":"Product close-up"},{"src":"img/gallery-keyboard-v2.jpg","alt":"AULA F87 Pro keyboard with purple backlight","cap":"Keyboard detail"},{"src":"img/gallery-unboxing.jpg","alt":"AULA F87 keyboard box on the desk","cap":"Unboxing"},{"src":"img/gallery-controller-v2.jpg","alt":"GameSir G7 Pro controller with swappable faceplate","cap":"Gear shot"}];
-  var lb = document.querySelector('.lb'), img = lb.querySelector('img'), cap = lb.querySelector('.lb-cap strong'), pos = lb.querySelector('.lb-cap span'), cur = -1;
-  function show(i) {
-    cur = (i + gal.length) % gal.length; var g = gal[cur];
-    img.src = g.src; img.alt = g.alt; cap.textContent = g.cap; pos.textContent = (cur + 1) + ' / ' + gal.length;
-    lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
-  }
-  function hide() { cur = -1; lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); }
-  root.addEventListener('click', function (e) {
-    var x = e.target.closest('[data-lbx]');
-    if (x) { var k = x.getAttribute('data-lbx'); if (k === 'close') hide(); else show(cur + (k === 'next' ? 1 : -1)); return; }
-    if (cur >= 0 && e.target === lb) { hide(); return; }
-    var f = e.target.closest('[data-lb]'); if (f) show(+f.getAttribute('data-lb'));
-  });
-  window.addEventListener('keydown', function (e) {
-    if (cur < 0) { var f = e.target.closest && e.target.closest('[data-lb]'); if (f && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); show(+f.getAttribute('data-lb')); } return; }
-    if (e.key === 'Escape') hide(); else if (e.key === 'ArrowRight') show(cur + 1); else if (e.key === 'ArrowLeft') show(cur - 1);
-  });
-  // Tilt and glow on gallery photos
-  root.addEventListener('mousemove', function (e) {
-    var f = e.target.closest('.gimg'); if (!f) return;
-    var b = f.getBoundingClientRect(), px = (e.clientX - b.left) / b.width, py = (e.clientY - b.top) / b.height;
-    f.style.setProperty('--mx', px * 100 + '%'); f.style.setProperty('--my', py * 100 + '%');
-    if (!reduce) { f.style.setProperty('--ry', (px - .5) * 8 + 'deg'); f.style.setProperty('--rx', (.5 - py) * 8 + 'deg'); }
-  });
-  root.addEventListener('mouseout', function (e) {
-    var f = e.target.closest('.gimg'); if (!f || f.contains(e.relatedTarget)) return;
-    f.style.setProperty('--rx', '0deg'); f.style.setProperty('--ry', '0deg');
-  });
   // Contact form sends through Formspree, with an email fallback
   var form = root.querySelector('form');
   if (form) {
